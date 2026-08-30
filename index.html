@@ -1,51 +1,153 @@
-PLC NINJA · SUPPORT
-Help with PLC Ninja
-Live PLC input, output and analog monitoring on iPhone. Read-only, always.
-Contact
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLC Ninja — Support</title>
+<meta name="description" content="Support and help for PLC Ninja, a read-only PLC monitoring app for iPhone.">
+<style>
+  :root {
+    --panel:      #dceafa;
+    --card:       #ffffff;
+    --ink:        #1b2733;
+    --ink-soft:   #5a6b7c;
+    --rule:       #b9cee6;
+    --live:       #17a34a;
+    --warn:       #d1451b;
+    --link:       #0a5bd3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--panel);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 72px; }
 
-Email and you'll get a reply. Include your PLC brand and model, how you're connecting, and what you expected to see.
+  header { padding: 8px 0 28px; }
+  .lamp {
+    display: inline-flex; align-items: center; gap: 8px;
+    font: 600 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: .12em; text-transform: uppercase;
+    color: var(--ink-soft); margin-bottom: 14px;
+  }
+  .lamp i {
+    width: 9px; height: 9px; border-radius: 50%;
+    background: var(--live); box-shadow: 0 0 0 3px rgba(23,163,74,.18);
+  }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -.02em; }
+  .sub { color: var(--ink-soft); margin: 0; }
 
-PLCNinja2026@gmail.com
+  .card {
+    background: var(--card); border-radius: 14px;
+    padding: 22px 24px; margin: 18px 0;
+    box-shadow: 0 1px 0 rgba(20,50,90,.06), 0 6px 18px rgba(20,50,90,.07);
+  }
+  .card h2 { font-size: 20px; margin: 0 0 12px; letter-spacing: -.01em; }
+  .card h3 { font-size: 16px; margin: 20px 0 4px; }
+  .card h3:first-of-type { margin-top: 6px; }
+  .card p  { margin: 0 0 10px; }
+  .card p:last-child { margin-bottom: 0; }
 
-The fastest way to get help with a connection problem is the app's own diagnostic report: Diagnostics → Send Diagnostic Report.
-Getting started
+  .contact a {
+    font: 600 19px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: var(--link); word-break: break-all;
+  }
+  .meta {
+    font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: var(--ink-soft);
+  }
+  code {
+    font: 15px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: #eef4fc; padding: 1px 5px; border-radius: 4px;
+  }
+  ul { margin: 0 0 10px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--link); }
 
-Try it without a PLC
-Open the app, tap Start Demo Mode. A complete simulated bottle-filling line runs with live values, so every page works with no hardware attached. Demo Mode is free on every plan.
+  .safety { border-left: 4px solid var(--warn); }
+  .safety h2 { color: var(--warn); }
 
-Connect to a real PLC
-Tap + NEW, pick your PLC model, enter its IP address, and choose how your phone reaches it — Ethernet through a switch, a direct Ethernet adapter, Wi-Fi, or a serial gateway. The Resources page inside the app walks through all four with example addresses.
+  footer {
+    margin-top: 34px; padding-top: 18px;
+    border-top: 1px solid var(--rule);
+    font-size: 14px; color: var(--ink-soft);
+    display: flex; flex-wrap: wrap; gap: 8px 18px;
+  }
+  @media (max-width: 480px) {
+    h1 { font-size: 28px; }
+    .wrap { padding: 24px 16px 56px; }
+    .card { padding: 18px 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
 
-Label your I/O
-Descriptions are what make the app useful — Infeed Conveyor Bottle Present beats I:0/4 at 2 a.m. Type them in, or import them from a CSV or a Studio 5000 L5X export in the machine editor.
-Common questions
+  <header>
+    <div class="lamp"><i></i> PLC Ninja · Support</div>
+    <h1>Help with PLC Ninja</h1>
+    <p class="sub">Live PLC input, output and analog monitoring on iPhone. Read-only, always.</p>
+  </header>
 
-Which PLCs does it work with?
-Allen-Bradley ControlLogix, CompactLogix, GuardLogix, MicroLogix and SLC-500; Siemens S7 and LOGO!; AutomationDirect DirectLOGIC; Mitsubishi FX.
+  <div class="card contact">
+    <h2>Contact</h2>
+    <p>Email and you'll get a reply. Include your PLC brand and model, how you're connecting, and what you expected to see.</p>
+    <p><a href="mailto:PLCNinja2026@gmail.com">PLCNinja2026@gmail.com</a></p>
+    <p class="meta">The fastest way to get help with a connection problem is the app's own diagnostic report: Diagnostics → Send Diagnostic Report.</p>
+  </div>
 
-Can it change anything on my PLC?
-No. PLC Ninja cannot force a point, write a value, or send a command. It is not a setting you can switch on — the capability is not in the app.
+  <div class="card">
+    <h2>Getting started</h2>
+    <h3>Try it without a PLC</h3>
+    <p>Open the app, tap <strong>Start Demo Mode</strong>. A complete simulated bottle-filling line runs with live values, so every page works with no hardware attached. Demo Mode is free on every plan.</p>
+    <h3>Connect to a real PLC</h3>
+    <p>Tap <strong>+ NEW</strong>, pick your PLC model, enter its IP address, and choose how your phone reaches it — Ethernet through a switch, a direct Ethernet adapter, Wi-Fi, or a serial gateway. The <strong>Resources</strong> page inside the app walks through all four with example addresses.</p>
+    <h3>Label your I/O</h3>
+    <p>Descriptions are what make the app useful — <em>Infeed Conveyor Bottle Present</em> beats <code>I:0/4</code> at 2 a.m. Type them in, or import them from a CSV or a Studio 5000 L5X export in the machine editor.</p>
+  </div>
 
-I can only see the CPU rack. Where are my remote racks?
-Remote racks, analog, HSC and DeviceNet cards need a paid plan once the free trial ends. Nothing is deleted — those points are still in your machine file and reappear when you subscribe.
+  <div class="card">
+    <h2>Common questions</h2>
 
-It connects, but values show ## or err
-## means that point is waiting its turn in the read budget; it fills in shortly. err means the read failed — usually a wrong address, or a module that isn't really in that slot. Check the address against the PLC program first.
+    <h3>Which PLCs does it work with?</h3>
+    <p>Allen-Bradley ControlLogix, CompactLogix, GuardLogix, MicroLogix and SLC-500; Siemens S7 and LOGO!; AutomationDirect DirectLOGIC; Mitsubishi FX.</p>
 
-Nothing updates over a serial connection
-MicroLogix and SLC-500 reads are never batched — each address is its own round trip. A large tag list directly slows every cycle. Lower the MicroLogix batch read size in Diagnostics, or hide points you don't need right now.
+    <h3>Can it change anything on my PLC?</h3>
+    <p>No. PLC Ninja cannot force a point, write a value, or send a command. It is not a setting you can switch on — the capability is not in the app.</p>
 
-How do I move a machine to a new phone?
-Open the machine, tap Send Machine File, and AirDrop or email it to yourself. On the new phone, tap Open a Contractor's Machine File. Storing your files on iCloud also keeps them if you delete and reinstall the app.
+    <h3>I can only see the CPU rack. Where are my remote racks?</h3>
+    <p>Remote racks, analog, HSC and DeviceNet cards need a paid plan once the free trial ends. Nothing is deleted — those points are still in your machine file and reappear when you subscribe.</p>
 
-Managing or cancelling a subscription
-Subscriptions are handled by Apple, not by us. On your iPhone: Settings → your name → Subscriptions. If you've reinstalled or changed phones, tap Restore Purchases on the plans screen.
+    <h3>It connects, but values show <code>##</code> or <code>err</code></h3>
+    <p><code>##</code> means that point is waiting its turn in the read budget; it fills in shortly. <code>err</code> means the read failed — usually a wrong address, or a module that isn't really in that slot. Check the address against the PLC program first.</p>
 
-Does it work with no signal?
-Yes. There is no account and no server. In a switchgear room with an Ethernet adapter plugged into an isolated network and no cell service, the app works exactly as it does at your desk.
-Safety
+    <h3>Nothing updates over a serial connection</h3>
+    <p>MicroLogix and SLC-500 reads are never batched — each address is its own round trip. A large tag list directly slows every cycle. Lower the MicroLogix batch read size in Diagnostics, or hide points you don't need right now.</p>
 
-PLC Ninja is a diagnostic aid, not a safety device. What it shows may be delayed, stale, incomplete or wrong. Always confirm the actual condition of field I/O at the device itself, and never use this app to test, verify or monitor any safety function or safety-related equipment.
-PLC Ninja
-Privacy Policy
-Contact
+    <h3>How do I move a machine to a new phone?</h3>
+    <p>Open the machine, tap <strong>Send Machine File</strong>, and AirDrop or email it to yourself. On the new phone, tap <strong>Open a Contractor's Machine File</strong>. Storing your files on iCloud also keeps them if you delete and reinstall the app.</p>
+
+    <h3>Managing or cancelling a subscription</h3>
+    <p>Subscriptions are handled by Apple, not by us. On your iPhone: <strong>Settings → your name → Subscriptions</strong>. If you've reinstalled or changed phones, tap <strong>Restore Purchases</strong> on the plans screen.</p>
+
+    <h3>Does it work with no signal?</h3>
+    <p>Yes. There is no account and no server. In a switchgear room with an Ethernet adapter plugged into an isolated network and no cell service, the app works exactly as it does at your desk.</p>
+  </div>
+
+  <div class="card safety">
+    <h2>Safety</h2>
+    <p>PLC Ninja is a diagnostic aid, not a safety device. What it shows may be delayed, stale, incomplete or wrong. Always confirm the actual condition of field I/O at the device itself, and never use this app to test, verify or monitor any safety function or safety-related equipment.</p>
+  </div>
+
+  <footer>
+    <span>PLC Ninja</span>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="mailto:PLCNinja2026@gmail.com">Contact</a>
+  </footer>
+
+</div>
+</body>
+</html>
